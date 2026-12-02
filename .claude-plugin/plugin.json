@@ -1,0 +1,11 @@
+{
+  "name": "clarify",
+  "displayName": "Clarify",
+  "version": "0.1.0",
+  "description": "Asks a short batch of blocking clarifying questions before non-trivial work starts, then proceeds with stated assumptions.",
+  "author": {
+    "name": "CiaranMccarthy1"
+  },
+  "license": "MIT",
+  "keywords": ["clarify", "requirements", "questions", "agent-skills"]
+}

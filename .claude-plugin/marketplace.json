@@ -1,0 +1,14 @@
+{
+  "name": "clarify-marketplace",
+  "owner": {
+    "name": "CiaranMccarthy1"
+  },
+  "description": "Clarify — an agent skill that asks blocking questions before work starts.",
+  "plugins": [
+    {
+      "name": "clarify",
+      "source": "./",
+      "description": "Asks a short batch of blocking clarifying questions before non-trivial work starts, then proceeds with stated assumptions."
+    }
+  ]
+}

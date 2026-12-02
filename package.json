@@ -1,0 +1,33 @@
+{
+  "name": "clarify-skill",
+  "version": "0.1.0",
+  "description": "Ask blocking clarifying questions before work starts — an agent skill for Claude Code, Codex, OpenCode, Cursor, Gemini CLI and Copilot.",
+  "license": "MIT",
+  "author": "CiaranMccarthy1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CiaranMccarthy1/Clarify.git"
+  },
+  "bin": {
+    "clarify-skill": "scripts/install.js"
+  },
+  "files": [
+    "skills",
+    "scripts/install.js",
+    "AGENTS.md"
+  ],
+  "engines": {
+    "node": ">=16.7"
+  },
+  "keywords": [
+    "agent",
+    "skill",
+    "claude",
+    "codex",
+    "opencode",
+    "cursor",
+    "gemini",
+    "copilot",
+    "clarify"
+  ]
+}
